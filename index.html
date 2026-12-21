@@ -4,54 +4,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Learning</title>
-    <style>
-     table, th, td{ 
-         border: 1px solid black; 
-         border-collapse:collapse;
-         max-width:100%;
-         
-     }
-     th{
-        background-color:lightblue;
-     }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Hello,everyone</h1>
-    <p>
-Phnom Penh is capital city of combodia.There have a lot of people come to live and work or study per year.
-    </p>
-    <br>
-    <p>
-I'm one who in those people to come live there.I'm study at University and at Department IT.I like to play game too.
-    </p>
-    <p>
-Now I have internship job near my University.I love to play game only holiday or free time fome study and work.
-    </p>
-    <table>
-          <thead>
-            <tr>
-                <th scope="col">Name</th>
-                <th>Hour</th>
-                <th>Day</th>
-                
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td scope="row">Programming</td>
-                <td>5h per/day</td>
-                <td>Everyday</td>
-            
-            </tr>
-            <tr>
-                <td scope="row">Studey</td>
-                <td>3h per/day</td>
-                <td>Monday -Friday </td>
-            
-            </tr>
+  <h1> Student Attendance Management System </h1>
+  <h2>Add Student for Attendance</h2>
+  <form id="student-form">
+    <input type="text" id="student-name"  placeholder="Enter student name:" required>
+    <input type="tex" id="student-id"  placeholder="Enter student ID:" required>
+    <select id="gender" required>
+        <option value=" " >Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+    </select>
+    <button type="submit">Add Student</button>
+  </form>
+  <div id="calculator">
+    <h2>Summary Information</h2>
+    <p>Total Student: <span id="totalStudent"> 0 </span></p>
+    <p>Total Present:<span id="totalPresent"> 0 </span></p>
+    <p>Total Absent:<span id="totalAbsent"> 0 </span></p>
+   </div> 
+   <p>Attendance Percentage:<span id="attendencePercentage">0%</span></p>
+    <h2>Student List</h2>
+    <input type="text" id="search" placeholder="Search Student">
+    <select id="filter">
+        <option value="All">All</option>
+        <option value="Present">Present</option>
+        <option value="Absent">Absent</option>
+    </select>
+    <button id="clearBtn">Clear All</button>
+    <div id="student-list"></div>
 
-       </tbody>
-    </table>
+    <script src="script.js"></script>
 </body>
 </html>
