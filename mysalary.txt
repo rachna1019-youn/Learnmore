@@ -1,4 +1,8 @@
 1000$ -> January 
 120$ -> February
 500$ -> March
-....
+600$ -> April
+500$ -> May
+:
+:
+...
