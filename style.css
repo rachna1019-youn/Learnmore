@@ -4,8 +4,411 @@
     box-sizing:border-box;
 
 }
+/*========================================
+ ======= Main Body + Head ============
+========================================== */
 body{
     font-family:Arial, Helvetica, sans-serif;
     text-align: center;
     line-height: 1.6;
+    background-color: #ededed;
+    color:#222;
 }
+body >p{
+   width:100%;
+    max-width:1000px;
+    margin:20px auto 35px;
+    padding:25px;
+    
+    background-color:#ffffff;
+    border:1px solid #e2e8f0;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+    
+    text-align:center;
+    font-size:17px;
+    font-weight:600;
+    color:#475569;
+     transition:all 0.3s ease;
+}
+
+h1{
+    font-size:35px;
+    margin-bottom:20px;
+}
+h2{
+    font-size:25px;
+    margin-top: 8px;
+}
+
+/*========================================
+ ======= Stundents Form  ============
+========================================== */
+#student-form{
+    width: 100%;
+    max-width:850px;
+    margin:0 auto 35px;
+    padding:25px;
+
+    display: flex;
+    flex-wrap:wrap;
+    align-items: center;
+    gap:15px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.06);
+    
+}
+#student-form input{
+    padding:12px;
+    border-color: lightskyblue;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+#student-form button{
+    flex:1;
+    min-width: 140px;
+    padding:14px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #ffffff;
+    background:linear-gradient(135deg, #2563eb, #1d4ed8);
+    border:none;
+    border-radius: 8px;
+    cursor:pointer;
+    box-shadow: 0 4px 10px rgba(37,99,255,0.2);
+}
+#gender{
+    width: 100%;
+    max-width: 150px;
+    margin: 2px;
+    padding:12px 15px;
+    border-color: lightskyblue;
+    background-color: #ffffff;
+    background-color: #ffffff;
+    border-radius: 10px;
+    border: 2px solid lightskyblue;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/*========================================
+ ======= Summary Attendance ============
+========================================== */
+#calculator{
+   display: grid; 
+   grid-template-columns: repeat(3,1fr);
+   gap:20px;
+
+   width:100%;
+   max-width:1000px;
+   margin:30px auto 20px;
+
+}
+#calculator h3{
+    padding:25px 20px;
+    margin:0;
+    background-color: #ffffff;
+    border:1px solid #e2e8f0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    
+}
+#calculator span{
+    display: block;
+    margin-top:15px;
+    font-weight: 700;
+    color: #2563eb;
+}
+#attendencePercentage{
+    display: block;
+    margin-top:12px;
+    font-size:36px;
+    color:#2563eb
+}
+/*========================================
+ ======= Search Student ============
+========================================== */
+#search{
+    width:100%;
+    max-width:500px;
+    padding:14px 16px;
+    font-size:15px;
+    color:#1e293b;
+
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius:8px;
+    outline:none;
+
+}
+#search::placeholder{
+    color:#94a3b3;
+}
+#filter{ 
+    width:100%;
+    max-width:220px;
+    margin:2px;
+    padding:14px 16px;
+    font-size:15px;
+    color:#334155;
+    background-color:#ffffff;
+    border:1px solid #cbd5e1;
+    border-radius:8px;
+
+    cursor:pointer;
+    outline:none;
+}
+#student-list{
+    width:100%;
+    max-width:1000px;
+    margin:25px auto;
+
+    display:flex;
+    flex-direction: column;
+    gap:15px;
+
+}
+#student-list > div{
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    flex-wrap:wrap;
+    gap:15px;
+    padding:20px;
+    background-color:#ffffff;
+    border:1px solid #e2e8f0;
+    border-radius:12px;
+
+    box-shadow:0 4px 12px rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+
+}
+#student-list > div:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+#student-list > div span{
+    font-size:15px;
+    font-weight:600;
+    color:#334155;
+
+}
+#student-list button{
+   
+    padding:10px 16px;
+    min-width:100px;
+    font-size:14px;
+    font-weight:600;
+    color:#ffffff;
+
+    border:none;
+    border-radius:7px;
+
+    
+    cursor:pointer;
+    transition: all 0.3s ease;
+}
+#student-list .deleteBtn{
+    background-color:#dc2626;
+}
+#student-list .deleteBtn:hover{
+    background-color: #f58a69;
+    transform: translateY(-2px);
+}
+#student-list .editBtn{
+    background-color: #2563eb;
+}
+#student-list .editBtn:hover{
+    background-color: #82d1ffe9;
+    transform: translateY(-2px);
+}
+#student-list .filterStatue{
+    background-color: #16a34a;
+}
+#student-list .filterStatue:hover{
+    background-color: #1ee8ab;
+    transform: translateY(-2px);
+}
+/*========================================
+ ======= Button Clear All ============
+========================================== */
+#clearBtn{
+    display: block;
+    width:100%;
+    max-width:1000px;
+    margin:25px auto;
+
+    padding:15px 20px;
+    font-size:15px;
+    font-size:15px;
+    font-weight:700;
+    color:#ffffff;
+
+    background:linear-gradient(135deg, #ef4444,#dc2626 );
+    border:none;
+    border-radius:9px;
+    cursor:pointer;
+
+    box-shadow:0 4px 12px rgba(220,38, 30, 0.2);
+
+}
+/*========================================
+ ======= Responsive Design (device) ============
+========================================== */
+@media screen and (max-width:992px){
+    body{
+        padding:22px;
+        
+    }
+    h1{
+        font-size:28px;
+        
+    }
+    #calculator{
+        gap:15px;
+    }
+    #calculator h3{
+        padding:20px 12px;
+    }
+}
+@media screen and (max-width:768){
+    body{
+        padding:22px;
+        
+    }
+    h1{
+        font-size:28px;
+        
+    }
+    #calculator{
+        gap:15px;
+    }
+    #calculator h3{
+        padding:20px 12px;
+    }
+}
+@media screen and (max-width:600px){
+    body{
+        padding:15px;
+        
+    }
+    h1{
+        font-size:23px;
+        padding:15px;
+        
+    }
+    h2{
+        
+        font-size:19px;
+        margin-top: 22px;
+    }
+    h3{
+        font-size: 14px;
+    }
+    body > p{
+        padding:20px;
+        font-size:20px;
+
+    }
+    #student-form{
+        flex-direction:column;
+        align-items:stretch;
+        padding:18px;
+        gap:12px;
+        
+    }
+    #student-form button{
+        width:100%;
+        padding:14px;
+        font-size:16px;
+        flex:none;
+        
+    }
+    #student-form input{
+        width:100%;
+        min-width:100%;
+        flex:none;
+        font-size:14px;
+    }
+    #student-form input, #student-form button{
+        width:100%;
+        max-width:100%;
+        
+    }
+    #student-list div{
+        margin: 35px auto;
+        flex-direction:column;
+        align-items:stretch;
+        
+    }
+    #studentList > div{
+        flex-direction:column;
+        align-items:stretch;
+        padding:16px;
+        
+    }
+    #student-list > div span{
+        font-size:14px;
+    }
+    #student-list button{
+        width:100%;
+        padding:12px;
+        
+    }
+    #clearBtn{
+        padding:13px;
+        font-size:14px;
+        
+    }
+    #search, #filter{
+        max-width: 100%;
+        width:100%;
+        margin-bottom:12px;
+    }
+    #calculator {
+        grid-template-columns:1fr;
+        gap:15px;
+        
+        
+    }
+    #calculator h3{
+        padding:20px;
+        
+    }
+    #calculator span{
+        font-size:28px;
+    }
+    #attendancePercentage{
+        font-size:30px;
+    }
+    
+
+
+}
+
+
+@media(max-width:400px){
+    body{
+        padding:10px;
+            
+    }
+    h1{
+        font-size:20px;
+            
+    }
+    #calculator span{
+        font-size:25px;
+            
+    }
+    #student-form, #student-list >div{
+        padding:15px;
+            
+    }
+    
+    
+}
+
