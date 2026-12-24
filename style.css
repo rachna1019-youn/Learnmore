@@ -1,0 +1,52 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    background-color: antiquewhite;
+    margin: 20px;
+}
+input[type="text"],
+input[type="number"],
+input[type="date"],
+select{
+    width:100%;
+    max-width:1000px;
+    padding:5px;
+    font-size: 15px;
+    margin:5px 0;
+}
+button{
+    /* font-size: 15px; */
+    padding:10px;
+    margin: 5px;
+    background-color:blueviolet;
+    width:100%;
+    max-width:100px;
+    border:none;
+    color: white;
+}
+table {
+   width:100%;
+   max-width:1200px;
+   border-collapse:collapse;
+}
+ th{
+    border:1px solid rgba(0,0,0,0.5);
+    color: green;
+    background-color:white;
+    text-align: left;
+    padding:8px ;
+}
+td{
+    font-size: 16px;
+    border:1px solid rgba(0,0,0,0.5);
+    color: rgb(36, 99, 227);
+    background-color:rgb(108, 239, 239);
+    text-align: left;
+    padding:8px ;
+}

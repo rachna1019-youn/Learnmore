@@ -4,13 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Learning</title>
+    <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
-    <h1>Hello,everyone</h1>
-    <p>Hello, my name is <b>Rachna Youn</b>. I am from Cambodia, and I am currently studying at the Royal University of Phnom Penh, also known as RUPP.<br>
-        I am in the Department of Information Technology. I chose IT because I am interested in computers and modern technology. At university, I am learning about programming, computer systems, and software development.<br>
-        Some subjects are difficult, but I try my best and continue practicing. I also want to improve my English so that I can read technical documents and communicate with people from other countries. After I graduate, I hope to find a job in the IT field.<br> 
-        My goal is to become a skilled IT professional and use technology to solve problems.
-    </p>
+   <h1>Lecturer Information</h1>
+   <form id="lecturerForm">
+      <input type="text" id="lecturerName" placeholder="Lecturer Name"  required>
+      <select id="lecturerGender">
+        <option value="" disabled selected>Select Gender</option>
+        <option value="Male">Male</option>
+        <option value="Female">Female</option>
+
+      </select>
+      <p>Date of Birth
+        <input type="date" id="dateBirth" placeholder="" required>
+      </p>
+      <p>Phone Number
+        <input type="number" id="phoneNumber" placeholder="012 xxx-xxx-x" required>
+      </p>
+      <input type="number" id="lecturerRate" placeholder="Lecturer Rate" required>
+      <button type="submit" id="addLecturer">Add Lecturer</button>
+   </form>
+   <table id="lecturerTable">
+     <thead>
+        <tr>
+            <th>Name</th>
+            <th>Gender</th>
+            <th>BirthDate</th>
+            <th>Phone</th>
+            <th>Rate</th>
+            <th>Action</th>
+        </tr>
+     </thead>
+     <tbody>
+        <!--Data must upend here-->
+     </tbody>
+
+   </table>
+    <script src="script.js"></script>
 </body>
 </html>
